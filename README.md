@@ -4,7 +4,9 @@
 
 ## 在线浏览
 
-部署后访问：**https://paradisefo.github.io/AI-quant/**
+**https://paradisefo.github.io/AI-quant/**
+
+首次部署需在 GitHub 仓库 **Settings → Pages → Build and deployment** 中，将 Source 设为 **Deploy from a branch**，Branch 选 **gh-pages** / **root**，保存即可。
 
 ## 本地运行
 
